@@ -30,3 +30,12 @@
 *.exe
 *.out
 *.app
+
+# IDE config files
+**/.idea/
+**/.vs/
+**/.vscode/
+
+# IDE output builds
+**/out/
+**/build/
