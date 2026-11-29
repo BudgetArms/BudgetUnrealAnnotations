@@ -32,10 +32,10 @@
 *.app
 
 # IDE config files
-**/.idea/
-**/.vs/
-**/.vscode/
+.idea/
+.vs/
+.vscode/
 
 # IDE output builds
-**/out/
-**/build/
+out/
+build/
