@@ -30,6 +30,7 @@ add_executable(${PROJECT_NAME} ${TARGET_PARAM}
     "Main.cpp"
 )
 
+target_link_libraries(${PROJECT_NAME} PRIVATE stdc++exp)
 
 # Compile at max warning level + treat warnings as errors
 if(MSVC)
