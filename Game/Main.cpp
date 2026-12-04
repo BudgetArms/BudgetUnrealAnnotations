@@ -9,6 +9,7 @@
 #include <exception>
 #include <filesystem>
 #include <memory>
+#include <meta>
 #include <print>
 
 
@@ -57,6 +58,7 @@
 
 
 // Game Includes
+
 
 namespace fs = std::filesystem;
 
@@ -134,6 +136,9 @@ void Start()
 {
     LoadFpsCounterScene();
     LoadGameNameScene();
+    
+    constexpr std::meta::info reflInt = ^^int;
+    std::println("Type: {}", std::meta::display_string_of(reflInt));
 }
 
 void LoadFpsCounterScene()
