@@ -3,6 +3,8 @@
 #include <print>
 #include <span>
 
+#include <imgui.h>
+
 
 struct BudgetReflection
 {
@@ -88,6 +90,7 @@ int main()
     std::println("Main");
 
     BudgetReflection::ParseNamespace<^^NamespaceTest>();
-
-    std::cin.get();
+    
+    IMGUI_CHECKVERSION();
+    ImGui::CreateContext();
 }
